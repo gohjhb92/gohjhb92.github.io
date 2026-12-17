@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:43:56.016Z",
+  "generatedAt": "2026-12-17T02:25:09.262Z",
   "timezone": "Asia/Singapore",
   "source": "Yahoo Finance chart API",
   "notes": [
@@ -35,7 +35,7 @@
       "changePercent": 12.226103524928565,
       "dayHigh": 35.705,
       "dayLow": 32.84,
-      "volume": 2449606,
+      "volume": 2451580,
       "marketTime": "2026-12-16T21:00:01.000Z",
       "source": "Yahoo Finance chart API"
     },
@@ -117,7 +117,7 @@
       "changePercent": 2.1378405495099253,
       "dayHigh": 132.46,
       "dayLow": 130.28,
-      "volume": 1855872,
+      "volume": 1858263,
       "marketTime": "2026-12-16T21:00:00.000Z",
       "source": "Yahoo Finance chart API"
     },
@@ -133,7 +133,7 @@
       "changePercent": -0.54545454545455,
       "dayHigh": 11.125,
       "dayLow": 10.873,
-      "volume": 10387350,
+      "volume": 10413791,
       "marketTime": "2026-12-16T21:00:00.000Z",
       "source": "Yahoo Finance chart API"
     },
@@ -149,7 +149,7 @@
       "changePercent": 0.047915668423564976,
       "dayHigh": 21.11,
       "dayLow": 20.425,
-      "volume": 10407053,
+      "volume": 10407072,
       "marketTime": "2026-12-16T21:00:02.000Z",
       "source": "Yahoo Finance chart API"
     },
@@ -164,7 +164,7 @@
       "change": -1.2099999999999937,
       "changePercent": -1.8649815043156504,
       "dayHigh": 64.62,
-      "dayLow": 63.14,
+      "dayLow": 63.16,
       "volume": 1728454,
       "marketTime": "2026-12-16T21:00:02.000Z",
       "source": "Yahoo Finance chart API"
