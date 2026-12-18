@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:12:52.152Z",
+  "generatedAt": "2026-12-18T00:35:48.539Z",
   "timezone": "Asia/Singapore",
   "source": "Yahoo Finance chart API",
   "notes": [
@@ -35,7 +35,7 @@
       "changePercent": 9.564164648910422,
       "dayHigh": 37.17,
       "dayLow": 36,
-      "volume": 1957714,
+      "volume": 2044447,
       "marketTime": "2026-12-17T21:00:01.000Z",
       "source": "Yahoo Finance chart API"
     },
@@ -51,7 +51,7 @@
       "changePercent": 7.47252747252747,
       "dayHigh": 20.22,
       "dayLow": 19.3,
-      "volume": 264735,
+      "volume": 270658,
       "marketTime": "2026-12-17T21:00:01.000Z",
       "source": "Yahoo Finance chart API"
     }
@@ -69,8 +69,8 @@
       "changePercent": -0.4169148302561066,
       "dayHigh": 16.731,
       "dayLow": 16.52,
-      "volume": 102455,
-      "marketTime": "2026-12-17T20:59:50.000Z",
+      "volume": 106272,
+      "marketTime": "2026-12-17T21:00:00.000Z",
       "source": "Yahoo Finance chart API"
     },
     {
@@ -79,14 +79,14 @@
       "role": "Wheat futures proxy",
       "currency": "USD",
       "exchange": "NYSEArca",
-      "price": 20.01,
+      "price": 20.03,
       "previousClose": 20.36,
-      "change": -0.34999999999999787,
-      "changePercent": -1.7190569744597144,
+      "change": -0.3299999999999983,
+      "changePercent": -1.6208251473477324,
       "dayHigh": 20.06,
       "dayLow": 19.725,
-      "volume": 251600,
-      "marketTime": "2026-12-17T20:57:38.000Z",
+      "volume": 253462,
+      "marketTime": "2026-12-17T21:00:00.000Z",
       "source": "Yahoo Finance chart API"
     },
     {
@@ -111,14 +111,14 @@
       "role": "Crude oil proxy",
       "currency": "USD",
       "exchange": "NYSEArca",
-      "price": 136.005,
+      "price": 136.02,
       "previousClose": 127.39,
-      "change": 8.614999999999995,
-      "changePercent": 6.762697228981862,
+      "change": 8.63000000000001,
+      "changePercent": 6.774472093570931,
       "dayHigh": 137.4,
       "dayLow": 135.36,
-      "volume": 1789165,
-      "marketTime": "2026-12-17T20:59:58.000Z",
+      "volume": 1850578,
+      "marketTime": "2026-12-17T21:00:00.000Z",
       "source": "Yahoo Finance chart API"
     },
     {
@@ -133,8 +133,8 @@
       "changePercent": -5.253456221198159,
       "dayHigh": 10.35,
       "dayLow": 10.111,
-      "volume": 19801944,
-      "marketTime": "2026-12-17T20:59:58.000Z",
+      "volume": 19924986,
+      "marketTime": "2026-12-17T21:00:00.000Z",
       "source": "Yahoo Finance chart API"
     },
     {
@@ -149,8 +149,8 @@
       "changePercent": -1.0556621880998027,
       "dayHigh": 21.05,
       "dayLow": 20.375,
-      "volume": 5990510,
-      "marketTime": "2026-12-17T20:59:59.000Z",
+      "volume": 8565122,
+      "marketTime": "2026-12-17T21:00:02.000Z",
       "source": "Yahoo Finance chart API"
     },
     {
@@ -159,14 +159,14 @@
       "role": "Fertilizer equity proxy",
       "currency": "USD",
       "exchange": "NYSE",
-      "price": 64.62,
+      "price": 64.6,
       "previousClose": 64.71,
-      "change": -0.0899999999999892,
-      "changePercent": -0.13908205841444785,
+      "change": -0.10999999999999943,
+      "changePercent": -0.16998918250656692,
       "dayHigh": 64.73,
       "dayLow": 63.72,
-      "volume": 1119450,
-      "marketTime": "2026-12-17T20:59:55.000Z",
+      "volume": 1298752,
+      "marketTime": "2026-12-17T21:00:02.000Z",
       "source": "Yahoo Finance chart API"
     }
   ]
