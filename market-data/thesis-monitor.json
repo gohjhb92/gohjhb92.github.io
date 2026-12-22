@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:25:17.001Z",
+  "generatedAt": "2026-12-22T08:53:46.449Z",
   "timezone": "Asia/Singapore",
   "source": "Yahoo Finance chart API",
   "notes": [
@@ -95,14 +95,14 @@
       "role": "Sugar ETC proxy",
       "currency": "USD",
       "exchange": "LSE",
-      "price": 10.99,
-      "previousClose": 11.085,
-      "change": -0.09500000000000064,
-      "changePercent": -0.8570139828597261,
-      "dayHigh": 11.285,
-      "dayLow": 10.935,
-      "volume": 90630,
-      "marketTime": "2026-12-21T16:35:04.000Z",
+      "price": 10.97,
+      "previousClose": 10.99,
+      "change": -0.019999999999999574,
+      "changePercent": -0.18198362147406347,
+      "dayHigh": 10.99,
+      "dayLow": 10.93,
+      "volume": 268,
+      "marketTime": "2026-12-22T08:30:01.000Z",
       "source": "Yahoo Finance chart API"
     },
     {
