@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:23:36.875Z",
+  "generatedAt": "2026-12-31T02:42:07.839Z",
   "timezone": "Asia/Singapore",
   "source": "Yahoo Finance chart API",
   "notes": [
@@ -35,7 +35,7 @@
       "changePercent": -7.359813084112159,
       "dayHigh": 33,
       "dayLow": 31.12,
-      "volume": 1465710,
+      "volume": 1465888,
       "marketTime": "2026-12-30T21:00:01.000Z",
       "source": "Yahoo Finance chart API"
     },
@@ -51,7 +51,7 @@
       "changePercent": -5.35320088300222,
       "dayHigh": 17.95,
       "dayLow": 16.68,
-      "volume": 218983,
+      "volume": 225022,
       "marketTime": "2026-12-30T21:00:01.000Z",
       "source": "Yahoo Finance chart API"
     }
@@ -111,13 +111,13 @@
       "role": "Crude oil proxy",
       "currency": "USD",
       "exchange": "NYSEArca",
-      "price": 130.3,
+      "price": 130.31,
       "previousClose": 135.5,
-      "change": -5.199999999999989,
-      "changePercent": -3.8376383763837554,
+      "change": -5.189999999999998,
+      "changePercent": -3.830258302583024,
       "dayHigh": 130.7,
       "dayLow": 128.76,
-      "volume": 2848740,
+      "volume": 2869281,
       "marketTime": "2026-12-30T21:00:00.000Z",
       "source": "Yahoo Finance chart API"
     },
@@ -133,7 +133,7 @@
       "changePercent": 0.22296544035673993,
       "dayHigh": 9,
       "dayLow": 8.844,
-      "volume": 17686006,
+      "volume": 17720245,
       "marketTime": "2026-12-30T21:00:00.000Z",
       "source": "Yahoo Finance chart API"
     },
@@ -149,7 +149,7 @@
       "changePercent": -4.073410922112803,
       "dayHigh": 22.001,
       "dayLow": 21.34,
-      "volume": 5066804,
+      "volume": 5067192,
       "marketTime": "2026-12-30T21:00:02.000Z",
       "source": "Yahoo Finance chart API"
     },
@@ -165,7 +165,7 @@
       "changePercent": -1.7220902612826554,
       "dayHigh": 67.38,
       "dayLow": 66.14,
-      "volume": 906268,
+      "volume": 907047,
       "marketTime": "2026-12-30T21:00:02.000Z",
       "source": "Yahoo Finance chart API"
     }
